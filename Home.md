@@ -1,6 +1,6 @@
 Welcome to the bm-mifare-classic wiki!
 
-![screenshot](https://user-images.githubusercontent.com/3501675/72763510-6289c600-3be4-11ea-8f86-c58f5ad7d16d.png)
+![image](https://user-images.githubusercontent.com/3501675/75094951-15f12c00-5590-11ea-9256-7665be78a509.png)
 
 
 Converts Mifare classic tool dump to nfc mfc classic dump and conversely
